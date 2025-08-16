@@ -1,0 +1,422 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEO Report - Fortune Agro Net</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 20px; background: #f5f5f5; }
+        .container { max-width: 1200px; margin: 0 auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .header { text-align: center; margin-bottom: 30px; padding-bottom: 20px; border-bottom: 2px solid #eee; }
+        .score-section { text-align: center; margin: 30px 0; padding: 30px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 15px; color: white; }
+        .breakdown-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin: 30px 0; }
+        .breakdown-card { background: #f8f9fa; padding: 20px; border-radius: 8px; text-align: center; border-left: 4px solid #007bff; }
+        .breakdown-card.good { border-left-color: #28a745; }
+        .breakdown-card.warning { border-left-color: #ffc107; }
+        .breakdown-card.error { border-left-color: #dc3545; }
+        .breakdown-score { font-size: 2em; font-weight: bold; margin: 10px 0; }
+        .breakdown-indicator { font-size: 1.5em; margin-right: 10px; }
+        .keywords-section { background: #e3f2fd; padding: 20px; border-radius: 8px; margin: 20px 0; }
+        .recommended-section { background: #e8f5e8; padding: 20px; border-radius: 8px; margin: 20px 0; }
+        .page-section { margin: 30px 0; padding: 20px; background: white; border: 1px solid #ddd; border-radius: 8px; page-break-before: always; }
+        .page-header { background: #f8f9fa; padding: 15px; margin: -20px -20px 20px -20px; border-radius: 8px 8px 0 0; }
+        table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+        th, td { padding: 12px; border: 1px solid #ddd; text-align: left; }
+        th { background: #f8f9fa; font-weight: bold; }
+        .analyzer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 15px; margin: 15px 0; }
+        .analyzer-card { border: 1px solid #ddd; border-radius: 5px; padding: 0; }
+        .analyzer-card-header { background: #f8f9fa; padding: 10px 15px; margin: 0; border-radius: 5px 5px 0 0; border-bottom: 1px solid #ddd; text-align: center; }
+        .analyzer-card-content { padding: 15px; }
+        .good { border-left: 4px solid #28a745; }
+        .warning { border-left: 4px solid #ffc107; }
+        .error { border-left: 4px solid #dc3545; }
+        .issues { color: #dc3545; margin: 10px 0; }
+        .suggestions { color: #007bff; margin: 10px 0; }
+        @media print { .page-section { page-break-before: always; } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Fortune Agro Net</h1>
+            <p><strong>Owner:</strong> Mr. Sunil Patel</p>
+            <p><strong>Phone:</strong> +91-9687617099</p>
+            <p><strong>Email:</strong> contact@fortunetagronet.com</p>
+            <p><strong>Address:</strong> DAMANGANGA INDUSTRIAL PARK - II, Plot No.205/206 & 207, Vapi - 396195, Valsad, Gujarat, India</p>
+            <p><strong>Website:</strong> https://fortuneagronet.com</p>
+            <p><strong>Analysis Date:</strong> 2025-08-16 15:25:51 | <strong>Pages Analyzed:</strong> 5</p>
+        </div>
+        
+        <div class="score-section">
+            <h2>🏆 Overall Website SEO Score</h2>
+            <div style="font-size: 4em; font-weight: bold; margin: 20px 0;">8.3/100</div>
+            <p>Weighted by page priority: Homepage (50%), Next 2 pages (40%), Remaining (10%)</p>
+            <p style="color: #ffeb3b; font-weight: bold;">⚠️ Homepage critical issues detected - overall score capped</p>
+        </div>
+        
+
+        
+        <div class="breakdown-grid">
+    
+            <div class="breakdown-card good">
+                <div class="breakdown-indicator">✅</div>
+                <div class="breakdown-score">100/100</div>
+                <div>Architecture</div>
+            </div>
+            
+            <div class="breakdown-card error">
+                <div class="breakdown-indicator">❌</div>
+                <div class="breakdown-score">23/100</div>
+                <div>Title Tags</div>
+            </div>
+            
+            <div class="breakdown-card error">
+                <div class="breakdown-indicator">❌</div>
+                <div class="breakdown-score">33/100</div>
+                <div>Meta Descriptions</div>
+            </div>
+            
+            <div class="breakdown-card error">
+                <div class="breakdown-indicator">❌</div>
+                <div class="breakdown-score">5/100</div>
+                <div>Headings</div>
+            </div>
+            
+            <div class="breakdown-card error">
+                <div class="breakdown-indicator">❌</div>
+                <div class="breakdown-score">49/100</div>
+                <div>Body Content</div>
+            </div>
+            
+            <div class="breakdown-card warning">
+                <div class="breakdown-indicator">⚠️</div>
+                <div class="breakdown-score">63/100</div>
+                <div>Images</div>
+            </div>
+            
+            <div class="breakdown-card error">
+                <div class="breakdown-indicator">❌</div>
+                <div class="breakdown-score">58/100</div>
+                <div>PageSpeed</div>
+            </div>
+            
+            <div class="breakdown-card error">
+                <div class="breakdown-indicator">❌</div>
+                <div class="breakdown-score">7/100</div>
+                <div>Social Media</div>
+            </div>
+            </div>
+        <div class="keywords-section">
+            <h2>🎯 Current Keywords (What the site is optimizing for now)</h2>
+            <table>
+                <tr><th>Keyword</th><th>Search Volume</th><th>Difficulty</th><th>SERP Rank</th></tr>
+        <tr style='background: #e8f5e8;'><td><strong>🎯 Anti Hail net</strong></td><td>700/mo</td><td>52/100</td><td>Not ranking</td></tr><tr><td>📋 Insect protection net</td><td>1,300/mo</td><td>48/100</td><td>Not ranking</td></tr><tr><td>📋 UV ROPE</td><td>900/mo</td><td>43/100</td><td>Not ranking</td></tr><tr><td>📋 Fencing net</td><td>2,200/mo</td><td>55/100</td><td>Not ranking</td></tr><tr><td>📋 Tape filament shade net</td><td>350/mo</td><td>41/100</td><td>Not ranking</td></tr><tr><td>📋 Monofilament shade net</td><td>650/mo</td><td>44/100</td><td>Not ranking</td></tr><tr><td>📋 Sunshade net</td><td>1,100/mo</td><td>47/100</td><td>Not ranking</td></tr><tr><td>📋 Scaffolding net</td><td>800/mo</td><td>46/100</td><td>Not ranking</td></tr><tr><td>📋 Mulching sheet</td><td>2,800/mo</td><td>57/100</td><td>Not ranking</td></tr></table></div>
+        <div class="page-section">
+            <div class="page-header">
+                <h3>📄 Page 1: https://fortuneagronet.com</h3>
+                <p><strong>Overall Page Score:</strong> 0/100</p>
+            </div>
+            <div class="analyzer-grid">
+        
+            <div class="analyzer-card error">
+                <div class="analyzer-card-header">
+                    <h4 style="margin: 0;">❌ Title Tag</h4>
+                </div>
+                <div class="analyzer-card-content">
+                    <div style="font-size: 1.2em; font-weight: bold; margin-bottom: 10px;">0/100</div>
+            <p><strong>Title:</strong> Fortune Agro Net - Shade Net Manufacturing Company in Gujarat, India</p><p><strong>Length:</strong> 68 characters</p><div class='issues'><strong>Issues:</strong><ul><li>❌ Title is too long (68 characters)</li><li>❌ Title contains duplicate meaningful words: net</li><li>❌ Primary keyword "Anti Hail net" not found in title</li></ul></div></div></div>
+            <div class="analyzer-card error">
+                <div class="analyzer-card-header">
+                    <h4 style="margin: 0;">❌ Meta Description</h4>
+                </div>
+                <div class="analyzer-card-content">
+                    <div style="font-size: 1.2em; font-weight: bold; margin-bottom: 10px;">39/100</div>
+            <p><strong>Length:</strong> 129 characters</p><div class='issues'><strong>Issues:</strong><ul><li>❌ Meta description contains duplicate meaningful words: net</li><li>❌ Primary keyword "Anti Hail net" not found in meta description</li></ul></div></div></div>
+            <div class="analyzer-card error">
+                <div class="analyzer-card-header">
+                    <h4 style="margin: 0;">❌ Headings</h4>
+                </div>
+                <div class="analyzer-card-content">
+                    <div style="font-size: 1.2em; font-weight: bold; margin-bottom: 10px;">0/100</div>
+            <p><strong>H1:</strong> 0, <strong>H2:</strong> 2, <strong>H3:</strong> 1</p><div class='issues'><strong>Issues:</strong><ul><li>❌ Missing H1 tag</li><li>❌ Heading hierarchy skipped from H2 to H4</li><li>❌ All caps headings found: H4</li></ul></div></div></div>
+            <div class="analyzer-card error">
+                <div class="analyzer-card-header">
+                    <h4 style="margin: 0;">❌ Body Content</h4>
+                </div>
+                <div class="analyzer-card-content">
+                    <div style="font-size: 1.2em; font-weight: bold; margin-bottom: 10px;">50/100</div>
+            <p><strong>Word Count:</strong> 370</p><div class='issues'><strong>Issues:</strong><ul><li>❌ Primary keyword density too low (0.3%)</li><li>❌ No H1 tag found</li><li>❌ Average sentence length too long (33.8 words)</li></ul></div><div class='suggestions' style='color: #28a745;'><strong>What's Working:</strong><ul><li>✅ Sufficient content length</li></ul></div></div></div>
+            <div class="analyzer-card warning">
+                <div class="analyzer-card-header">
+                    <h4 style="margin: 0;">⚠️ Images</h4>
+                </div>
+                <div class="analyzer-card-content">
+                    <div style="font-size: 1.2em; font-weight: bold; margin-bottom: 10px;">60/100</div>
+            <p><strong>Images:</strong> 7 total, 7 with alt text</p><div class='issues'><strong>Issues:</strong><ul><li>❌ 7 images missing keywords in alt text</li></ul></div><div class='suggestions' style='color: #28a745;'><strong>What's Working:</strong><ul><li>✅ Good foundation</li><li>✅ Good alt text coverage</li></ul></div></div></div>
+            <div class="analyzer-card error">
+                <div class="analyzer-card-header">
+                    <h4 style="margin: 0;">❌ Schema Markup</h4>
+                </div>
+                <div class="analyzer-card-content">
+                    <div style="font-size: 1.2em; font-weight: bold; margin-bottom: 10px;">0/100</div>
+            <div class='issues'><strong>Issues:</strong><ul><li>❌ No schema markup found</li></ul></div></div></div>
+            <div class="analyzer-card error">
+                <div class="analyzer-card-header">
+                    <h4 style="margin: 0;">❌ PageSpeed Insights</h4>
+                </div>
+                <div class="analyzer-card-content">
+                    <div style="font-size: 1.2em; font-weight: bold; margin-bottom: 10px;">58/100</div>
+            <p><strong>Mobile:</strong> 63/100, <strong>Desktop:</strong> 53/100</p><div class='suggestions' style='color: #28a745;'><strong>What's Working:</strong><ul><li>✅ Good page performance</li></ul></div></div></div></div></div>
+        <div class="page-section">
+            <div class="page-header">
+                <h3>📄 Page 2: https://fortuneagronet.com/Contact.aspx</h3>
+                <p><strong>Overall Page Score:</strong> 0/100</p>
+            </div>
+            <div class="analyzer-grid">
+        
+            <div class="analyzer-card error">
+                <div class="analyzer-card-header">
+                    <h4 style="margin: 0;">❌ Title Tag</h4>
+                </div>
+                <div class="analyzer-card-content">
+                    <div style="font-size: 1.2em; font-weight: bold; margin-bottom: 10px;">39/100</div>
+            <p><strong>Title:</strong> Fortune Agro Net</p><p><strong>Length:</strong> 16 characters</p><div class='issues'><strong>Issues:</strong><ul><li>❌ Title is too short (16 characters)</li><li>❌ Primary keyword "Anti Hail net" not found in title</li><li>❌ No target keywords found in title</li></ul></div></div></div>
+            <div class="analyzer-card error">
+                <div class="analyzer-card-header">
+                    <h4 style="margin: 0;">❌ Meta Description</h4>
+                </div>
+                <div class="analyzer-card-content">
+                    <div style="font-size: 1.2em; font-weight: bold; margin-bottom: 10px;">0/100</div>
+            <p><strong>Length:</strong> 0 characters</p><div class='issues'><strong>Issues:</strong><ul><li>❌ Missing meta description</li></ul></div></div></div>
+            <div class="analyzer-card error">
+                <div class="analyzer-card-header">
+                    <h4 style="margin: 0;">❌ Headings</h4>
+                </div>
+                <div class="analyzer-card-content">
+                    <div style="font-size: 1.2em; font-weight: bold; margin-bottom: 10px;">0/100</div>
+            <p><strong>H1:</strong> 1, <strong>H2:</strong> 1, <strong>H3:</strong> 0</p><div class='issues'><strong>Issues:</strong><ul><li>❌ Heading hierarchy skipped from H2 to H5</li><li>❌ Heading structure has H2 but jumps to H4 without H3</li><li>❌ Deep heading levels (H5-H6) used without sufficient H2 structure</li></ul></div></div></div>
+            <div class="analyzer-card error">
+                <div class="analyzer-card-header">
+                    <h4 style="margin: 0;">❌ Body Content</h4>
+                </div>
+                <div class="analyzer-card-content">
+                    <div style="font-size: 1.2em; font-weight: bold; margin-bottom: 10px;">47/100</div>
+            <p><strong>Word Count:</strong> 116</p><div class='issues'><strong>Issues:</strong><ul><li>❌ Content too short (116 words)</li><li>❌ Primary keyword density could be higher (0.9%)</li></ul></div></div></div>
+            <div class="analyzer-card warning">
+                <div class="analyzer-card-header">
+                    <h4 style="margin: 0;">⚠️ Images</h4>
+                </div>
+                <div class="analyzer-card-content">
+                    <div style="font-size: 1.2em; font-weight: bold; margin-bottom: 10px;">75/100</div>
+            <p><strong>Images:</strong> 1 total, 1 with alt text</p><div class='issues'><strong>Issues:</strong><ul><li>❌ 1 images missing keywords in alt text</li></ul></div><div class='suggestions' style='color: #28a745;'><strong>What's Working:</strong><ul><li>✅ Good foundation</li><li>✅ Good alt text coverage</li></ul></div></div></div>
+            <div class="analyzer-card error">
+                <div class="analyzer-card-header">
+                    <h4 style="margin: 0;">❌ Schema Markup</h4>
+                </div>
+                <div class="analyzer-card-content">
+                    <div style="font-size: 1.2em; font-weight: bold; margin-bottom: 10px;">0/100</div>
+            <div class='issues'><strong>Issues:</strong><ul><li>❌ No schema markup found</li></ul></div></div></div></div></div>
+        <div class="page-section">
+            <div class="page-header">
+                <h3>📄 Page 3: https://fortuneagronet.com/about-us.html</h3>
+                <p><strong>Overall Page Score:</strong> 0/100</p>
+            </div>
+            <div class="analyzer-grid">
+        
+            <div class="analyzer-card error">
+                <div class="analyzer-card-header">
+                    <h4 style="margin: 0;">❌ Title Tag</h4>
+                </div>
+                <div class="analyzer-card-content">
+                    <div style="font-size: 1.2em; font-weight: bold; margin-bottom: 10px;">0/100</div>
+            <p><strong>Title:</strong> Fortune Agro Net - Shade Net Manufacturing Company in Gujarat, India</p><p><strong>Length:</strong> 68 characters</p><div class='issues'><strong>Issues:</strong><ul><li>❌ Title is too long (68 characters)</li><li>❌ Title contains duplicate meaningful words: net</li><li>❌ Primary keyword "Anti Hail net" not found in title</li></ul></div></div></div>
+            <div class="analyzer-card error">
+                <div class="analyzer-card-header">
+                    <h4 style="margin: 0;">❌ Meta Description</h4>
+                </div>
+                <div class="analyzer-card-content">
+                    <div style="font-size: 1.2em; font-weight: bold; margin-bottom: 10px;">39/100</div>
+            <p><strong>Length:</strong> 129 characters</p><div class='issues'><strong>Issues:</strong><ul><li>❌ Meta description contains duplicate meaningful words: net</li><li>❌ Primary keyword "Anti Hail net" not found in meta description</li></ul></div></div></div>
+            <div class="analyzer-card error">
+                <div class="analyzer-card-header">
+                    <h4 style="margin: 0;">❌ Headings</h4>
+                </div>
+                <div class="analyzer-card-content">
+                    <div style="font-size: 1.2em; font-weight: bold; margin-bottom: 10px;">0/100</div>
+            <p><strong>H1:</strong> 1, <strong>H2:</strong> 2, <strong>H3:</strong> 0</p><div class='issues'><strong>Issues:</strong><ul><li>❌ Heading hierarchy skipped from H2 to H4</li><li>❌ Heading structure has H2 but jumps to H4 without H3</li><li>❌ Primary keyword "Anti Hail net" not found in H1 tag</li></ul></div></div></div>
+            <div class="analyzer-card error">
+                <div class="analyzer-card-header">
+                    <h4 style="margin: 0;">❌ Body Content</h4>
+                </div>
+                <div class="analyzer-card-content">
+                    <div style="font-size: 1.2em; font-weight: bold; margin-bottom: 10px;">50/100</div>
+            <p><strong>Word Count:</strong> 398</p><div class='issues'><strong>Issues:</strong><ul><li>❌ Primary keyword density too low (0.3%)</li></ul></div><div class='suggestions' style='color: #28a745;'><strong>What's Working:</strong><ul><li>✅ Sufficient content length</li></ul></div></div></div>
+            <div class="analyzer-card warning">
+                <div class="analyzer-card-header">
+                    <h4 style="margin: 0;">⚠️ Images</h4>
+                </div>
+                <div class="analyzer-card-content">
+                    <div style="font-size: 1.2em; font-weight: bold; margin-bottom: 10px;">60/100</div>
+            <p><strong>Images:</strong> 7 total, 7 with alt text</p><div class='issues'><strong>Issues:</strong><ul><li>❌ 7 images missing keywords in alt text</li></ul></div><div class='suggestions' style='color: #28a745;'><strong>What's Working:</strong><ul><li>✅ Good foundation</li><li>✅ Good alt text coverage</li></ul></div></div></div>
+            <div class="analyzer-card error">
+                <div class="analyzer-card-header">
+                    <h4 style="margin: 0;">❌ Schema Markup</h4>
+                </div>
+                <div class="analyzer-card-content">
+                    <div style="font-size: 1.2em; font-weight: bold; margin-bottom: 10px;">0/100</div>
+            <div class='issues'><strong>Issues:</strong><ul><li>❌ No schema markup found</li></ul></div></div></div></div></div>
+        <div class="page-section">
+            <div class="page-header">
+                <h3>📄 Page 4: https://fortuneagronet.com/Scaffolding-Net.html</h3>
+                <p><strong>Overall Page Score:</strong> 0/100</p>
+            </div>
+            <div class="analyzer-grid">
+        
+            <div class="analyzer-card error">
+                <div class="analyzer-card-header">
+                    <h4 style="margin: 0;">❌ Title Tag</h4>
+                </div>
+                <div class="analyzer-card-content">
+                    <div style="font-size: 1.2em; font-weight: bold; margin-bottom: 10px;">39/100</div>
+            <p><strong>Title:</strong> Scaffolding Net Manufacturing Company in Gujarat, India</p><p><strong>Length:</strong> 55 characters</p><div class='issues'><strong>Issues:</strong><ul><li>❌ Brand name not found in title</li><li>❌ Primary keyword "Anti Hail net" not found in title</li><li>❌ No target keywords found in title</li></ul></div></div></div>
+            <div class="analyzer-card error">
+                <div class="analyzer-card-header">
+                    <h4 style="margin: 0;">❌ Meta Description</h4>
+                </div>
+                <div class="analyzer-card-content">
+                    <div style="font-size: 1.2em; font-weight: bold; margin-bottom: 10px;">49/100</div>
+            <p><strong>Length:</strong> 133 characters</p><div class='issues'><strong>Issues:</strong><ul><li>❌ Primary keyword "Anti Hail net" not found in meta description</li></ul></div></div></div>
+            <div class="analyzer-card error">
+                <div class="analyzer-card-header">
+                    <h4 style="margin: 0;">❌ Headings</h4>
+                </div>
+                <div class="analyzer-card-content">
+                    <div style="font-size: 1.2em; font-weight: bold; margin-bottom: 10px;">15/100</div>
+            <p><strong>H1:</strong> 1, <strong>H2:</strong> 1, <strong>H3:</strong> 0</p><div class='issues'><strong>Issues:</strong><ul><li>❌ Heading hierarchy skipped from H1 to H4</li><li>❌ Heading structure has H2 but jumps to H4 without H3</li><li>❌ Primary keyword "Anti Hail net" not found in H1 tag</li></ul></div></div></div>
+            <div class="analyzer-card error">
+                <div class="analyzer-card-header">
+                    <h4 style="margin: 0;">❌ Body Content</h4>
+                </div>
+                <div class="analyzer-card-content">
+                    <div style="font-size: 1.2em; font-weight: bold; margin-bottom: 10px;">50/100</div>
+            <p><strong>Word Count:</strong> 466</p><div class='issues'><strong>Issues:</strong><ul><li>❌ Primary keyword density too low (0.2%)</li></ul></div><div class='suggestions' style='color: #28a745;'><strong>What's Working:</strong><ul><li>✅ Sufficient content length</li></ul></div></div></div>
+            <div class="analyzer-card warning">
+                <div class="analyzer-card-header">
+                    <h4 style="margin: 0;">⚠️ Images</h4>
+                </div>
+                <div class="analyzer-card-content">
+                    <div style="font-size: 1.2em; font-weight: bold; margin-bottom: 10px;">60/100</div>
+            <p><strong>Images:</strong> 7 total, 7 with alt text</p><div class='issues'><strong>Issues:</strong><ul><li>❌ 7 images missing keywords in alt text</li></ul></div><div class='suggestions' style='color: #28a745;'><strong>What's Working:</strong><ul><li>✅ Good foundation</li><li>✅ Good alt text coverage</li></ul></div></div></div>
+            <div class="analyzer-card error">
+                <div class="analyzer-card-header">
+                    <h4 style="margin: 0;">❌ Schema Markup</h4>
+                </div>
+                <div class="analyzer-card-content">
+                    <div style="font-size: 1.2em; font-weight: bold; margin-bottom: 10px;">0/100</div>
+            <div class='issues'><strong>Issues:</strong><ul><li>❌ No schema markup found</li></ul></div></div></div></div></div>
+        <div class="page-section">
+            <div class="page-header">
+                <h3>📄 Page 5: https://fortuneagronet.com/Wind-Protection-Net.html</h3>
+                <p><strong>Overall Page Score:</strong> 0/100</p>
+            </div>
+            <div class="analyzer-grid">
+        
+            <div class="analyzer-card error">
+                <div class="analyzer-card-header">
+                    <h4 style="margin: 0;">❌ Title Tag</h4>
+                </div>
+                <div class="analyzer-card-content">
+                    <div style="font-size: 1.2em; font-weight: bold; margin-bottom: 10px;">39/100</div>
+            <p><strong>Title:</strong> Wind Protection Net Manufacturing Company in Gujarat, India</p><p><strong>Length:</strong> 59 characters</p><div class='issues'><strong>Issues:</strong><ul><li>❌ Brand name not found in title</li><li>❌ Primary keyword "Anti Hail net" not found in title</li><li>❌ No target keywords found in title</li></ul></div></div></div>
+            <div class="analyzer-card error">
+                <div class="analyzer-card-header">
+                    <h4 style="margin: 0;">❌ Meta Description</h4>
+                </div>
+                <div class="analyzer-card-content">
+                    <div style="font-size: 1.2em; font-weight: bold; margin-bottom: 10px;">39/100</div>
+            <p><strong>Length:</strong> 147 characters</p><div class='issues'><strong>Issues:</strong><ul><li>❌ Meta description contains duplicate meaningful words: shade, from</li><li>❌ Primary keyword "Anti Hail net" not found in meta description</li></ul></div></div></div>
+            <div class="analyzer-card error">
+                <div class="analyzer-card-header">
+                    <h4 style="margin: 0;">❌ Headings</h4>
+                </div>
+                <div class="analyzer-card-content">
+                    <div style="font-size: 1.2em; font-weight: bold; margin-bottom: 10px;">9/100</div>
+            <p><strong>H1:</strong> 1, <strong>H2:</strong> 0, <strong>H3:</strong> 0</p><div class='issues'><strong>Issues:</strong><ul><li>❌ Heading hierarchy skipped from H1 to H4</li><li>❌ Heading structure has H1 but jumps to H3 without H2</li><li>❌ Primary keyword "Anti Hail net" not found in H1 tag</li></ul></div></div></div>
+            <div class="analyzer-card error">
+                <div class="analyzer-card-header">
+                    <h4 style="margin: 0;">❌ Body Content</h4>
+                </div>
+                <div class="analyzer-card-content">
+                    <div style="font-size: 1.2em; font-weight: bold; margin-bottom: 10px;">47/100</div>
+            <p><strong>Word Count:</strong> 236</p><div class='issues'><strong>Issues:</strong><ul><li>❌ Content could be longer (236 words)</li><li>❌ Primary keyword density too low (0.4%)</li><li>❌ Average sentence length too long (39.7 words)</li></ul></div></div></div>
+            <div class="analyzer-card warning">
+                <div class="analyzer-card-header">
+                    <h4 style="margin: 0;">⚠️ Images</h4>
+                </div>
+                <div class="analyzer-card-content">
+                    <div style="font-size: 1.2em; font-weight: bold; margin-bottom: 10px;">60/100</div>
+            <p><strong>Images:</strong> 4 total, 4 with alt text</p><div class='issues'><strong>Issues:</strong><ul><li>❌ 4 images missing keywords in alt text</li></ul></div><div class='suggestions' style='color: #28a745;'><strong>What's Working:</strong><ul><li>✅ Good foundation</li><li>✅ Good alt text coverage</li></ul></div></div></div>
+            <div class="analyzer-card error">
+                <div class="analyzer-card-header">
+                    <h4 style="margin: 0;">❌ Schema Markup</h4>
+                </div>
+                <div class="analyzer-card-content">
+                    <div style="font-size: 1.2em; font-weight: bold; margin-bottom: 10px;">0/100</div>
+            <div class='issues'><strong>Issues:</strong><ul><li>❌ No schema markup found</li></ul></div></div></div></div></div>
+        <div class="page-section">
+            <div class="page-header">
+                <h3>📱 Social Media Analysis</h3>
+                <p><strong>Overall Social Score:</strong> 7/100</p>
+            </div>
+            <div class="analyzer-grid">
+        
+                <div class="analyzer-card error">
+                    <div class="analyzer-card-header">
+                        <h4 style="margin: 0;">❌ 📘 Facebook</h4>
+                    </div>
+                    <div class="analyzer-card-content">
+                        <div style="font-size: 1.2em; font-weight: bold; margin-bottom: 10px;">0/100</div>
+                        <p><strong>URL:</strong> None</p>
+                        <p><strong>Followers:</strong> None</p>
+                        <p><strong>Posts Last Week:</strong> None</p>
+                        <p><strong>Avg Engagement:</strong> None</p>
+                        <p><strong>Monthly Growth:</strong> None</p>
+                    </div>
+                </div>
+                
+                <div class="analyzer-card error">
+                    <div class="analyzer-card-header">
+                        <h4 style="margin: 0;">❌ 📷 Instagram</h4>
+                    </div>
+                    <div class="analyzer-card-content">
+                        <div style="font-size: 1.2em; font-weight: bold; margin-bottom: 10px;">20/100</div>
+                        <p><strong>URL:</strong> https://www.instagram.com/fortuneagronet/</p>
+                        <p><strong>Followers:</strong> None</p>
+                        <p><strong>Posts Last Week:</strong> None</p>
+                        <p><strong>Avg Engagement:</strong> None</p>
+                        <p><strong>Monthly Growth:</strong> None</p>
+                    </div>
+                </div>
+                
+                <div class="analyzer-card error">
+                    <div class="analyzer-card-header">
+                        <h4 style="margin: 0;">❌ 🐦 Twitter</h4>
+                    </div>
+                    <div class="analyzer-card-content">
+                        <div style="font-size: 1.2em; font-weight: bold; margin-bottom: 10px;">0/100</div>
+                        <p><strong>URL:</strong> None</p>
+                        <p><strong>Followers:</strong> None</p>
+                        <p><strong>Posts Last Week:</strong> None</p>
+                        <p><strong>Avg Engagement:</strong> None</p>
+                        <p><strong>Monthly Growth:</strong> None</p>
+                    </div>
+                </div>
+                </div></div>
+        <div style="text-align: center; margin-top: 40px; padding-top: 20px; border-top: 1px solid #eee; color: #666;">
+            <p>Generated by SEO Analyzer | Report Date: 2025-08-16 15:26:00</p>
+        </div>
+    </div>
+</body>
+</html>
+    
